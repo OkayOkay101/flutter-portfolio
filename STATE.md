@@ -13,7 +13,6 @@ ID: S
 - [ ] S1 ยกเลิกคีย์/token/รหัสผ่านในโปรเจกต์เดิมและ repo public `flutter_workschool` ถ้าเป็นค่าจริง — user · P1 · needs-approval
 - [ ] S2 ลองแอปบนมือถือจริง — user · P2 · ready
 - [ ] S3 หน้าเพลงยังแสดง Playing เมื่อเสียเสียงให้แอปอื่น (เดิมชื่อ M1, ต้องเพิ่มแพ็กเกจ) — user · P2 · needs-approval
-- [ ] S4 push commit ในเครื่องขึ้น GitHub — user · P2 · needs-approval
 - [ ] S5 ชื่อหน้า BMR ถูกตัดเป็น "…" ที่ฟอนต์ 2 เท่า (แก้ต้องเปลี่ยน UI) — user · P3 · needs-approval
 
 ## In progress
