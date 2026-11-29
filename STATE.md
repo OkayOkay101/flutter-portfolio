@@ -36,8 +36,6 @@ APK: `build/app/outputs/flutter-apk/app-release.apk` · ภาพ: `outputs/` (�
 `.superpowers/sdd/*/progress.md` (บรรทัด `Ruling:`)
 
 ## Summary
-แอปรวม 23 หน้าเสร็จ ทดสอบบน emulator แล้ว
-อยู่บน GitHub แบบ private
-ค้าง: ค่าลับในงานเดิม เครื่องจริง และการ push
+แอป 23 หน้า ค้างตามข้อใน Open
 
 ประวัติ git เดิม: `C:\Users\Smart\.claude\backups\2026-11-29_flutter-portfolio-history-rewrite\old-history.bundle`
