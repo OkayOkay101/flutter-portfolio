@@ -10,8 +10,7 @@ ID: S
 - Flutter `C:\Users\Smart\.tools\flutter` (ไม่อยู่ใน PATH) · JAVA_HOME `C:\Users\Smart\.tools\jdk-21\jdk-21.0.13.0.2+1` · ANDROID_HOME `%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Local\Android\Sdk` · AVD `portfolio_api36`
 
 ## Open
-- [ ] S1 ยกเลิก HF token, Google key และเปลี่ยนรหัส DB 2 ตัว — user · P1 · needs-approval
-- [ ] S6 ลบสำรอง `.claude\backups\2026-11-29_blank-coursework-keys`; ประวัติ git `htdocs_flutter_application_1` ยังมี Google key — user · P2 · needs-approval
+- [ ] S7 repo `OTEROBOT/flutter_application_1` ยัง PUBLIC (ตรวจ 2026-11-29); ปิดหรือล้างประวัติถ้าเป็นของคุณ — user · P1 · needs-approval
 - [ ] S2 ลองแอปบนมือถือจริง — user · P2 · ready
 - [ ] S3 หน้าเพลงยังแสดง Playing เมื่อเสียเสียงให้แอปอื่น (เดิมชื่อ M1, ต้องเพิ่มแพ็กเกจ) — user · P2 · needs-approval
 - [ ] S5 ชื่อหน้า BMR ถูกตัดเป็น "…" ที่ฟอนต์ 2 เท่า (แก้ต้องเปลี่ยน UI) — user · P3 · needs-approval
@@ -23,7 +22,9 @@ ID: S
 - APK ชื่อ Flutter Portfolio บน emulator API 36: task, contact, group อยู่ครบหลัง force-stop (verified)
 - dark mode, แนวนอน, ฟอนต์ 2 เท่า: ดูภาพ 5 หน้า (EN) ไม่พบ layout พัง นอกจาก S5; อีก 19 หน้าไม่ได้ดูภาพ (verified)
 - test 578/578, analyze สะอาด (verified)
-- ลบค่าลับ 4 ค่าจากต้นฉบับ 21 ไฟล์ สแกนซ้ำไม่พบ 4 ค่านี้นอกไฟล์ build; ไม่ได้ build โปรเจกต์เดิม
+- S1: ผู้ใช้แจ้งว่ายกเลิกคีย์/เปลี่ยนรหัสแล้ว (AI ไม่ได้ตรวจ)
+- ลบค่าลับ 4 ค่าจากต้นฉบับ, ลบไฟล์ build 29+15; ไม่ได้ build โปรเจกต์เดิม
+- S6: เขียนประวัติ `htdocs_flutter_application_1` ใหม่ ตรวจ object ไม่พบ 4 ค่า; ลบชุดสำรองแล้ว (verified)
 
 ## Files
 APK: `build/app/outputs/flutter-apk/app-release.apk` · ภาพ: `outputs/` (ไม่ commit)
