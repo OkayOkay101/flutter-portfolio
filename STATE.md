@@ -10,7 +10,7 @@ ID: S
 - Flutter `C:\Users\Smart\.tools\flutter` (ไม่อยู่ใน PATH) · JAVA_HOME `C:\Users\Smart\.tools\jdk-21\jdk-21.0.13.0.2+1` · ANDROID_HOME `%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Local\Android\Sdk` · AVD `portfolio_api36`
 
 ## Open
-- [ ] S1 ยกเลิกคีย์/token/รหัสผ่านในโปรเจกต์เดิมและ repo public `flutter_workschool` ถ้าเป็นค่าจริง — user · P1 · needs-approval
+- [ ] S1 ยกเลิก HF token (`aitest`), Google key (`f_googlemap*` ฯลฯ), เปลี่ยนรหัส DB (`get_location.php`) — ยังอยู่ในไฟล์ในเครื่อง; `flutter_workschool` เปิดสาธารณะไม่ได้แล้ว (404) — user · P1 · needs-approval
 - [ ] S2 ลองแอปบนมือถือจริง — user · P2 · ready
 - [ ] S3 หน้าเพลงยังแสดง Playing เมื่อเสียเสียงให้แอปอื่น (เดิมชื่อ M1, ต้องเพิ่มแพ็กเกจ) — user · P2 · needs-approval
 - [ ] S5 ชื่อหน้า BMR ถูกตัดเป็น "…" ที่ฟอนต์ 2 เท่า (แก้ต้องเปลี่ยน UI) — user · P3 · needs-approval
