@@ -11,7 +11,7 @@ ID: S
 
 ## Open
 - [ ] S1 ยกเลิก HF token, Google key และเปลี่ยนรหัส DB 2 ตัว — user · P1 · needs-approval
-- [ ] S6 ลบ APK/JAR 15 ไฟล์ใน `build` (`aitest`, `f_googlemaps*`) ที่มีคีย์ข้างใน และสำรอง `.claude\backups\2026-11-29_blank-coursework-keys`; ประวัติ git `htdocs_flutter_application_1` ยังมี Google key — user · P2 · needs-approval
+- [ ] S6 ลบสำรอง `.claude\backups\2026-11-29_blank-coursework-keys`; ประวัติ git `htdocs_flutter_application_1` ยังมี Google key — user · P2 · needs-approval
 - [ ] S2 ลองแอปบนมือถือจริง — user · P2 · ready
 - [ ] S3 หน้าเพลงยังแสดง Playing เมื่อเสียเสียงให้แอปอื่น (เดิมชื่อ M1, ต้องเพิ่มแพ็กเกจ) — user · P2 · needs-approval
 - [ ] S5 ชื่อหน้า BMR ถูกตัดเป็น "…" ที่ฟอนต์ 2 เท่า (แก้ต้องเปลี่ยน UI) — user · P3 · needs-approval
