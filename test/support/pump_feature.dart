@@ -5,21 +5,29 @@ import 'package:flutter_portfolio/app/theme.dart';
 import 'package:flutter_portfolio/l10n/app_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// Pumps one feature page on a small phone screen in [locale].
+/// Pumps one feature page in [locale], on a small phone screen by default.
 Future<void> pumpFeature(
   WidgetTester tester,
   FeatureEntry entry,
-  Locale locale,
-) async {
-  tester.view.physicalSize = const Size(360, 640);
+  Locale locale, {
+  Size size = const Size(360, 640),
+  Brightness brightness = Brightness.light,
+  double textScale = 1,
+}) async {
+  tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     MaterialApp(
-      theme: buildAppTheme(Brightness.light),
+      theme: buildAppTheme(brightness),
       locale: locale,
       localizationsDelegates: appLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context)
+            .copyWith(textScaler: TextScaler.linear(textScale)),
+        child: child!,
+      ),
       home: Builder(builder: entry.builder),
     ),
   );

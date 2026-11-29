@@ -21,7 +21,10 @@ UI code imports `package:material_ui/material_ui.dart`, not `package:flutter/mat
 - On an Android 16 (API 36) emulator with three-button navigation, all 23 pages opened in English and in Thai, with no error pattern found in logcat.
 - On the same emulator: an inventory row survived an app restart, the melody played, and the WebView showed typed text.
 
-Not tested: a physical phone, Android versions other than 16, dark mode, landscape, large font sizes, and saving tasks or contacts on a device.
+- After the rename, `flutter test` passed 578 tests, including 138 that open every page in both languages in dark mode, at 640×360 landscape, and with 2× text. They check only the first view of each page.
+- On the same emulator with the renamed release APK: a task, a contact and a group survived a force-stop. The home, BMR, sliding puzzle, tasks and contacts pages were checked by screenshot in English in dark mode, landscape and 2× font. At 2× font the BMR page title is cut off with an ellipsis.
+
+Not tested: a physical phone, Android versions other than 16, and the other 19 pages by screenshot in those three display modes.
 
 ## Known limits
 - If Android takes audio focus away (for example another app starts playing), the music page can still show "Playing".
