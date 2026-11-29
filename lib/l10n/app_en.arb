@@ -1,0 +1,645 @@
+{
+  "@@locale": "en",
+  "appTitle": "Flutter Portfolio",
+  "settingsTitle": "About & settings",
+  "settingsLanguage": "Language",
+  "settingsSystemLanguage": "System",
+  "aboutBody": "Coursework projects combined into one offline Android app. Network features use built-in sample data.",
+  "aboutSources": "Original projects",
+  "categoryTools": "Tools",
+  "categoryGames": "Games",
+  "categoryLocalData": "On-device database",
+  "categoryMockApi": "Mock API",
+  "categoryMaps": "Maps",
+  "categoryMedia": "Media",
+  "categoryBasics": "Flutter Basics",
+  "commonMockData": "Sample data — nothing leaves this device",
+  "commonRetry": "Try again",
+  "commonCancel": "Cancel",
+  "commonDelete": "Delete",
+  "commonSave": "Save",
+  "commonAdd": "Add",
+  "commonEdit": "Edit",
+  "bmrTitle": "BMR & TDEE Calculator",
+  "bmrSummary": "Daily energy needs from the Harris-Benedict formula",
+  "bmrGender": "Gender",
+  "bmrMale": "Male",
+  "bmrFemale": "Female",
+  "bmrAge": "Enter age (years)",
+  "bmrWeight": "Enter weight (kg)",
+  "bmrHeight": "Enter height (cm)",
+  "bmrActivity": "Activity Level",
+  "bmrActivityNone": "No Exercise",
+  "bmrActivityLight": "Light Exercise (1-3 days/week)",
+  "bmrActivityModerate": "Moderate Exercise (4-5 days/week)",
+  "bmrActivityHeavy": "Heavy Exercise (6-7 days/week)",
+  "bmrActivityAthlete": "Athlete (2 times/day)",
+  "bmrCalculate": "Calculate",
+  "bmrInvalid": "Please fill all fields correctly. Age 1–120, weight 1–500 kg, height 30–300 cm.",
+  "bmrResultBmr": "BMR: {value} cal",
+  "@bmrResultBmr": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "bmrResultTdee": "TDEE: {value} cal",
+  "@bmrResultTdee": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "spamTitle": "Spam Detector",
+  "spamSummary": "Highlights spam and phishing wording in a message",
+  "spamMessage": "Enter a message",
+  "spamEnglishOnly": "Only English wording is checked. Spam in other languages is not detected.",
+  "spamCheck": "Check Spam",
+  "spamEmpty": "Please enter a message.",
+  "spamTooLong": "The message is too long ({max} characters at most).",
+  "@spamTooLong": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+  "spamVerdictClean": "✅ Not Spam",
+  "spamVerdictSpam": "🚨 General Spam Detected!",
+  "spamVerdictPhishing": "🚨 Phishing Spam Detected!",
+  "sortingTitle": "Sorting Algorithm Simulation",
+  "sortingSummary": "Watch six algorithms sort ten numbers",
+  "sortingGenerate": "Generate Numbers",
+  "sortingStart": "Start Sorting",
+  "sortingInsertion": "Insertion Sort",
+  "sortingSelection": "Selection Sort",
+  "sortingBubble": "Bubble Sort",
+  "sortingMerge": "Merge Sort",
+  "sortingQuick": "Quick Sort",
+  "sortingHeap": "Heap Sort",
+  "queueTitle": "Circular Queue",
+  "queueSummary": "Add and remove numbers in a five-slot ring",
+  "queueInput": "Enter a number",
+  "queueEnqueue": "Enqueue",
+  "queueDequeue": "Dequeue",
+  "queueFull": "Queue is Full!",
+  "queueEmpty": "Queue is Empty!",
+  "queueEnterNumber": "Please enter a number.",
+  "queueInvalidNumber": "Enter a whole number from {min} to {max}.",
+  "@queueInvalidNumber": {
+    "placeholders": {
+      "min": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "puzzleTitle": "Sliding Puzzle",
+  "puzzleSummary": "Slide the 4×4 tiles back into order",
+  "puzzleShuffle": "Shuffle",
+  "puzzleHint": "Hint",
+  "puzzleMinMoves": "At least {count} moves to solve",
+  "@puzzleMinMoves": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "puzzleSolved": "Congratulations! You solved it!",
+  "guessTitle": "Guess The Number",
+  "guessSummary": "Find the secret number in ten tries",
+  "guessWelcome": "Welcome to the Guess The Number Game!",
+  "guessIntro": "Try to guess the secret number between {min} and {max} in {limit} tries.\nGood luck!",
+  "@guessIntro": {
+    "placeholders": {
+      "min": { "type": "int" },
+      "max": { "type": "int" },
+      "limit": { "type": "int" }
+    }
+  },
+  "guessStart": "Start Game",
+  "guessGameTitle": "Game Page",
+  "guessPrompt": "Guess the secret number between {min} and {max}!",
+  "@guessPrompt": {
+    "placeholders": {
+      "min": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "guessAttemptsOf": "Attempts: {count} of {limit}",
+  "@guessAttemptsOf": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "limit": { "type": "int" }
+    }
+  },
+  "guessCurrent": "Current Guess: {value}",
+  "@guessCurrent": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "guessTooLow": "Too low! Try a higher number.",
+  "guessTooHigh": "Too high! Try a lower number.",
+  "guessNeedNumber": "Type a number first.",
+  "guessHistory": "Guesses: {list}",
+  "@guessHistory": {
+    "placeholders": {
+      "list": { "type": "String" }
+    }
+  },
+  "guessClear": "Clear",
+  "guessSubmit": "Submit",
+  "guessVictoryTitle": "Victory!",
+  "guessVictoryMessage": "Congratulations! You won!",
+  "guessVictoryAttempts": "Attempts: {count}",
+  "@guessVictoryAttempts": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "guessVictoryGuesses": "Your guesses: {list}",
+  "@guessVictoryGuesses": {
+    "placeholders": {
+      "list": { "type": "String" }
+    }
+  },
+  "guessOverTitle": "Game Over",
+  "guessOverMessage": "Game Over!",
+  "guessReveal": "The number was {number}.",
+  "@guessReveal": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "guessRestart": "Restart Game",
+  "guessBackToStart": "Back to Start Page",
+  "tapTitle": "Tap the Button Game",
+  "tapSummary": "Hit the jumping button as often as you can in 30 seconds",
+  "tapTimeLeft": "Time Left: {seconds}",
+  "@tapTimeLeft": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "tapScore": "Score: {score}",
+  "@tapScore": {
+    "placeholders": {
+      "score": { "type": "int" }
+    }
+  },
+  "tapButton": "Tap me!",
+  "tapGameOver": "Game Over!",
+  "tapRestart": "Restart Game",
+  "bullethellTitle": "Bullet Hell",
+  "bullethellSummary": "Dodge spinning rings of bullets",
+  "bullethellStart": "Start Game",
+  "bullethellStatus": "Health: {health} · Drag to move",
+  "@bullethellStatus": {
+    "placeholders": {
+      "health": { "type": "int" }
+    }
+  },
+  "bullethellGameOver": "Game Over",
+  "bullethellRestart": "Restart",
+  "flameTitle": "Flame Ability Demo",
+  "flameSummary": "A Flame game prototype: tap to use an ability with a cooldown",
+  "flameInstructions": "Tap the game area to use the ability ({seconds} s cooldown).",
+  "@flameInstructions": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "flameReady": "Ability ready",
+  "flameUsed": "Ability used! Target: ({x}, {y})",
+  "@flameUsed": {
+    "placeholders": {
+      "x": { "type": "int" },
+      "y": { "type": "int" }
+    }
+  },
+  "flameCooldown": "Ability on cooldown!",
+  "tasksTitle": "Tasks",
+  "tasksSummary": "A to-do list saved in SQLite on this device",
+  "tasksFieldTitle": "Title",
+  "tasksFieldDescription": "Description",
+  "tasksCreate": "Create New",
+  "tasksUpdate": "Update",
+  "tasksTitleRequired": "Please enter a title",
+  "tasksDeleteTitle": "Confirm Delete",
+  "tasksDeleteMessage": "Do you want to delete this task?",
+  "tasksDeleteYes": "Yes",
+  "tasksDeleted": "Successfully deleted a task!",
+  "tasksEmpty": "No tasks yet. Tap + to add one.",
+  "tasksDbError": "Could not use the task database.",
+  "contactsTitle": "Contacts & Groups",
+  "contactsSummary": "An address book with groups, saved in SQLite",
+  "contactsTabContacts": "Contacts",
+  "contactsTabGroups": "Groups",
+  "contactsAddContact": "Add contact",
+  "contactsEditContact": "Edit contact",
+  "contactsFirstName": "First name",
+  "contactsLastName": "Last name",
+  "contactsEmail": "Email",
+  "contactsPhone": "Phone",
+  "contactsGroup": "Group",
+  "contactsNoGroup": "No group",
+  "contactsFirstNameRequired": "Please enter a first name",
+  "contactsEmpty": "No contacts yet.",
+  "contactsGroupName": "Group Name",
+  "contactsAddGroup": "Add Group",
+  "contactsUpdateGroup": "Update Group",
+  "contactsClear": "Clear",
+  "contactsGroupNameRequired": "Please enter a group name",
+  "contactsNoGroups": "No groups yet.",
+  "contactsDeleteTitle": "Confirm Delete",
+  "contactsDeleteContactMessage": "Are you sure you want to delete this contact?",
+  "contactsDeleteGroupMessage": "Are you sure you want to delete this group? Its contacts are kept without a group.",
+  "contactsDbError": "Could not use the contact database.",
+  "inventoryTitle": "Inventory",
+  "inventorySummary": "Items and quantities saved in SQLite",
+  "inventoryName": "Name",
+  "inventoryQuantity": "Quantity",
+  "inventoryDescription": "Description",
+  "inventoryNewItem": "New Item",
+  "inventoryAddItem": "Add Item",
+  "inventoryUpdateItem": "Update Item",
+  "inventoryNameRequired": "Please enter a name",
+  "inventoryQuantityInvalid": "Enter a whole number from 0 to {max}",
+  "@inventoryQuantityInvalid": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+  "inventoryQuantityLine": "Quantity: {quantity}",
+  "@inventoryQuantityLine": {
+    "placeholders": {
+      "quantity": { "type": "int" }
+    }
+  },
+  "inventoryDeleteTitle": "Confirm Delete",
+  "inventoryDeleteMessage": "Do you want to delete this item?",
+  "inventoryEmpty": "No items. Tap + to add one.",
+  "inventoryDbError": "Could not use the inventory database.",
+  "commonSimulateFailure": "Fail next request",
+  "commonReload": "Reload",
+  "restTasksTitle": "REST Tasks",
+  "restTasksSummary": "List, view, add, edit and delete tasks on a mock server",
+  "restTasksTabTasks": "Tasks",
+  "restTasksTabItems": "Items",
+  "restTasksEmpty": "No tasks. Tap + to add one.",
+  "restTasksItemsEmpty": "No items.",
+  "restTasksError": "The request failed.",
+  "restTasksDetailTitle": "Task Detail",
+  "restTasksNewTitle": "Insert new Task",
+  "restTasksEditTitle": "Update Task",
+  "restTasksFieldTitle": "Title",
+  "restTasksFieldDescription": "Description",
+  "restTasksFieldFirstName": "First Name",
+  "restTasksFieldLastName": "Last Name",
+  "restTasksFieldEmail": "Email",
+  "restTasksFieldPhone": "Phone",
+  "restTasksFieldGroup": "Group",
+  "restTasksDetailLine": "{label}: {value}",
+  "@restTasksDetailLine": {
+    "placeholders": {
+      "label": { "type": "String" },
+      "value": { "type": "String" }
+    }
+  },
+  "restTasksTitleRequired": "Please enter a title",
+  "restTasksCreate": "Create new",
+  "restTasksUpdate": "Update",
+  "restTasksSaveFailed": "Could not save the task. Your text is kept, so you can try again.",
+  "restTasksDeleteTitle": "Confirm Delete",
+  "restTasksDeleteMessage": "Do you want to delete this task?",
+  "restTasksDeleteYes": "Yes",
+  "restTasksDeleted": "Task deleted.",
+  "restTasksDeleteFailed": "Could not delete the task.",
+  "albumsTitle": "Albums",
+  "albumsSummary": "An album list from a mock API, with covers drawn on the device",
+  "albumsError": "Failed to load albums.",
+  "albumsEmpty": "No albums",
+  "albumsCover": "Cover of {title}",
+  "@albumsCover": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "aiTextTitle": "AI Text (samples)",
+  "aiTextSummary": "A text generation screen with prewritten sample replies",
+  "aiTextNotice": "No AI model is used. Every reply is a prewritten sample, chosen on this device from the words in your prompt.",
+  "aiTextPrompt": "Enter your prompt",
+  "aiTextGenerate": "Generate",
+  "aiTextPromptRequired": "Please enter a prompt.",
+  "aiTextError": "Failed to generate text.",
+  "aiTextReplyLabel": "Sample reply",
+  "aiTextReplyGreeting": "Hello! This is a sample reply. A real text model would continue the conversation from here.",
+  "aiTextReplyFlutter": "Sample reply: Flutter builds an app from widgets. Describe the screen for the current state, and the framework redraws it when the state changes.",
+  "aiTextReplyWeather": "Sample reply: this app cannot check the weather, because it never goes online. Look outside, or carry an umbrella to be safe.",
+  "aiTextReplyFood": "Sample reply: try fried rice with an egg and some vegetables. It is quick and uses what is already in the kitchen.",
+  "aiTextReplyStudy": "Sample reply: study for 25 minutes, rest for 5, then explain what you learned in your own words.",
+  "aiTextReplyGeneralA": "Sample reply: that is an interesting prompt. A real model would write new text about it.",
+  "aiTextReplyGeneralB": "Sample reply: here is one idea. Split the question into smaller parts and answer them one at a time.",
+  "aiTextReplyGeneralC": "Sample reply: once upon a time, a small app answered every question without ever leaving the phone.",
+  "mapDemoTitle": "Offline Map",
+  "mapDemoSummary": "Add, edit and delete places on a drawn sample map",
+  "mapDemoHint": "Tap the map to add a place. Drag to move.",
+  "mapDemoMapLabel": "Sample map with place markers",
+  "mapDemoNotToScale": "Sample drawing, not a real map",
+  "mapDemoZoomIn": "Zoom in",
+  "mapDemoZoomOut": "Zoom out",
+  "mapDemoMyLocation": "My location (sample)",
+  "mapDemoCurrentLocation": "Sample location: {lat}, {lng}",
+  "@mapDemoCurrentLocation": {
+    "placeholders": {
+      "lat": { "type": "String" },
+      "lng": { "type": "String" }
+    }
+  },
+  "mapDemoSelected": "{name} — {coordinates}",
+  "@mapDemoSelected": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "coordinates": { "type": "String" }
+    }
+  },
+  "mapDemoCoordinates": "Lat: {lat}, Lng: {lng}",
+  "@mapDemoCoordinates": {
+    "placeholders": {
+      "lat": { "type": "String" },
+      "lng": { "type": "String" }
+    }
+  },
+  "mapDemoAddPlace": "Add place",
+  "mapDemoNewPlace": "Save location",
+  "mapDemoEditPlace": "Edit location",
+  "mapDemoName": "Location name",
+  "mapDemoLatitude": "Latitude",
+  "mapDemoLongitude": "Longitude",
+  "mapDemoNameRequired": "Please enter a name",
+  "mapDemoNumberRange": "Enter a number from {min} to {max}",
+  "@mapDemoNumberRange": {
+    "placeholders": {
+      "min": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "mapDemoDeleteTitle": "Delete Location",
+  "mapDemoDeleteMessage": "Are you sure you want to delete this location?",
+  "mapDemoEmpty": "No places yet.",
+  "mapDemoBusy": "Updating places...",
+  "mapDemoError": "Could not use the sample places.",
+  "musicTitle": "Music Player",
+  "musicSummary": "Play, pause and stop a melody bundled with the app",
+  "musicTrack": "Sample melody, made for this app",
+  "musicPlay": "Play",
+  "musicPause": "Pause",
+  "musicStop": "Stop",
+  "musicLoading": "Loading...",
+  "musicStopped": "Stopped",
+  "musicPlaying": "Playing...",
+  "musicPaused": "Paused",
+  "musicError": "Could not play the sound.",
+  "musicTime": "{position} / {duration}",
+  "@musicTime": {
+    "placeholders": {
+      "position": { "type": "String" },
+      "duration": { "type": "String" }
+    }
+  },
+  "basicsStateTitle": "State & counters",
+  "basicsStateSummary": "setState, separate counters and fresh state on each screen",
+  "basicsStateTabCounter": "Counter",
+  "basicsStateTabTwo": "Two counters",
+  "basicsStateWelcome": "Hello, welcome to the counter app!",
+  "basicsStatePressed": "You have pressed the button this many times:",
+  "basicsStateAddOne": "Increment",
+  "basicsStateAddTwo": "Increment twice",
+  "basicsStateSubtract": "Decrement",
+  "basicsStateSetTen": "Set to 10",
+  "basicsStateReset": "Set to 0",
+  "basicsStateCounterValue": "Counter {number}: {count}",
+  "@basicsStateCounterValue": {
+    "placeholders": {
+      "number": { "type": "String" },
+      "count": { "type": "String" }
+    }
+  },
+  "basicsStateCounterAdd": "Increment counter {number}",
+  "@basicsStateCounterAdd": {
+    "placeholders": {
+      "number": { "type": "String" }
+    }
+  },
+  "basicsStateOpenScreen": "Open another screen",
+  "basicsStateScreenTitle": "WOWZERS",
+  "basicsStateScreenNumber": "Screen {number}",
+  "@basicsStateScreenNumber": {
+    "placeholders": {
+      "number": { "type": "String" }
+    }
+  },
+  "basicsStateThirdScreen": "Go to screen 3",
+  "basicsStateBack": "Go back",
+  "basicsLayoutTitle": "Layout & responsive",
+  "basicsLayoutSummary": "MediaQuery, OrientationBuilder, LayoutBuilder and OverflowBar",
+  "basicsLayoutTabScreen": "Screen size",
+  "basicsLayoutTabOrientation": "Orientation",
+  "basicsLayoutTabBreakpoints": "Breakpoints",
+  "basicsLayoutTabOverflow": "OverflowBar",
+  "basicsLayoutInfo": "Width: {width}\nHeight: {height}\nOrientation: {orientation}",
+  "@basicsLayoutInfo": {
+    "placeholders": {
+      "width": { "type": "String" },
+      "height": { "type": "String" },
+      "orientation": { "type": "String" }
+    }
+  },
+  "basicsLayoutOrientationName": "{orientation, select, portrait{portrait} other{landscape}}",
+  "@basicsLayoutOrientationName": {
+    "placeholders": {
+      "orientation": { "type": "String" }
+    }
+  },
+  "basicsLayoutWideBox": "Responsive Container",
+  "basicsLayoutPortrait": "Portrait Layout",
+  "basicsLayoutLandscape": "Landscape Layout",
+  "basicsLayoutNumber": "{number, select, n1{One} n2{Two} n3{Three} n4{Four} n5{Five} n6{Six} n7{Seven} n8{Eight} n9{Nine} n10{Ten} other{?}}",
+  "@basicsLayoutNumber": {
+    "placeholders": {
+      "number": { "type": "String" }
+    }
+  },
+  "basicsLayoutColumns": "Available width {width}: {columns} columns",
+  "@basicsLayoutColumns": {
+    "placeholders": {
+      "width": { "type": "String" },
+      "columns": { "type": "String" }
+    }
+  },
+  "basicsLayoutOverflowHint": "OverflowBar keeps these icons in a row, and stacks them when they do not fit.",
+  "basicsNavigationTitle": "Navigation & passing data",
+  "basicsNavigationSummary": "Push, pop, a drawer, and data sent to the next page and back",
+  "basicsNavigationTabPush": "Push and pop",
+  "basicsNavigationTabData": "Pass data",
+  "basicsNavigationGoSecond": "Go to second screen",
+  "basicsNavigationSecondTitle": "Second Screen",
+  "basicsNavigationGoBackFirst": "Go back to first screen",
+  "basicsNavigationMenuHint": "The menu button at the top right opens the drawer.",
+  "basicsNavigationDrawerHeader": "Drawer Header",
+  "basicsNavigationItem": "Item {number}",
+  "@basicsNavigationItem": {
+    "placeholders": {
+      "number": { "type": "String" }
+    }
+  },
+  "basicsNavigationLastChoice": "Last menu choice: {item}",
+  "@basicsNavigationLastChoice": {
+    "placeholders": {
+      "item": { "type": "String" }
+    }
+  },
+  "basicsNavigationFirstName": "First name",
+  "basicsNavigationLastName": "Last name",
+  "basicsNavigationEmail": "Email",
+  "basicsNavigationPhone": "Phone",
+  "basicsNavigationFirstNameRequired": "Please enter a first name",
+  "basicsNavigationLastNameRequired": "Please enter a last name",
+  "basicsNavigationEmailRequired": "Please enter an email address",
+  "basicsNavigationEmailInvalid": "Enter a valid email address",
+  "basicsNavigationPhoneRequired": "Please enter a phone number",
+  "basicsNavigationPhoneInvalid": "Enter a phone number with 6 to 15 digits",
+  "basicsNavigationSend": "Send data",
+  "basicsNavigationPageTwo": "Page two",
+  "basicsNavigationShowFirstName": "First name: {value}",
+  "@basicsNavigationShowFirstName": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "basicsNavigationShowLastName": "Last name: {value}",
+  "@basicsNavigationShowLastName": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "basicsNavigationShowEmail": "Email: {value}",
+  "@basicsNavigationShowEmail": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "basicsNavigationShowPhone": "Phone: {value}",
+  "@basicsNavigationShowPhone": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+  "basicsNavigationReplyLabel": "Reply to page one",
+  "basicsNavigationReplyRequired": "Please type a reply",
+  "basicsNavigationSendBack": "Send back",
+  "basicsNavigationReply": "Reply from page two: {reply}",
+  "@basicsNavigationReply": {
+    "placeholders": {
+      "reply": { "type": "String" }
+    }
+  },
+  "basicsNavigationNoReply": "Page two closed without a reply",
+  "basicsFormsTitle": "Forms & input",
+  "basicsFormsSummary": "Text fields, saved input, a demo login and contact details",
+  "basicsFormsTabText": "Text input",
+  "basicsFormsTabSaved": "Saved list",
+  "basicsFormsTabLogin": "Login",
+  "basicsFormsTabInfo": "Contact info",
+  "basicsFormsEchoLabel": "Enter some text",
+  "basicsFormsEchoRequired": "Please enter some text",
+  "basicsFormsSubmit": "Submit",
+  "basicsFormsClear": "Clear",
+  "basicsFormsEchoResult": "You entered: {text}",
+  "@basicsFormsEchoResult": {
+    "placeholders": {
+      "text": { "type": "String" }
+    }
+  },
+  "basicsFormsSaveLabel": "Enter something",
+  "basicsFormsSaveRequired": "Please enter something to save",
+  "basicsFormsClearField": "Clear the field",
+  "basicsFormsNoSaved": "No items saved yet!",
+  "basicsFormsLoadFailed": "Could not read the saved items.",
+  "basicsFormsSaveFailed": "Could not save. The new item may be gone after you leave.",
+  "basicsFormsDemoAccount": "Demo account. Username: {username}  Password: {password}",
+  "@basicsFormsDemoAccount": {
+    "placeholders": {
+      "username": { "type": "String" },
+      "password": { "type": "String" }
+    }
+  },
+  "basicsFormsUsername": "Username",
+  "basicsFormsPassword": "Password",
+  "basicsFormsUsernameRequired": "Please enter a username",
+  "basicsFormsPasswordRequired": "Please enter a password",
+  "basicsFormsLogin": "Login",
+  "basicsFormsLoginFailed": "Invalid username or password!",
+  "basicsFormsWelcome": "Welcome, {username}",
+  "@basicsFormsWelcome": {
+    "placeholders": {
+      "username": { "type": "String" }
+    }
+  },
+  "basicsFormsLoggedIn": "You are logged in as {username}",
+  "@basicsFormsLoggedIn": {
+    "placeholders": {
+      "username": { "type": "String" }
+    }
+  },
+  "basicsFormsLogout": "Logout",
+  "basicsFormsInfoHeading": "Enter your contact details",
+  "basicsFormsEmail": "Email",
+  "basicsFormsName": "Name",
+  "basicsFormsPhone": "Phone",
+  "basicsFormsEmailHint": "e.g. sample@example.com",
+  "basicsFormsNameHint": "e.g. Sample Name",
+  "basicsFormsPhoneHint": "e.g. 000-000-0000",
+  "basicsFormsEmailRequired": "Please enter an email address",
+  "basicsFormsEmailInvalid": "Enter a valid email address",
+  "basicsFormsNameRequired": "Please enter a name",
+  "basicsFormsPhoneRequired": "Please enter a phone number",
+  "basicsFormsPhoneInvalid": "Enter a phone number with 6 to 15 digits",
+  "basicsFormsShowInfo": "Show info",
+  "basicsFormsInfoResult": "Email: {email}\nName: {name}\nPhone: {phone}",
+  "@basicsFormsInfoResult": {
+    "placeholders": {
+      "email": { "type": "String" },
+      "name": { "type": "String" },
+      "phone": { "type": "String" }
+    }
+  },
+  "basicsClockTitle": "Clock & buttons",
+  "basicsClockSummary": "A live clock, a button counter, and typed numbers added up",
+  "basicsClockTabClock": "Clock",
+  "basicsClockTabButton": "Button",
+  "basicsClockTabAdd": "Type and add",
+  "basicsClockHello": "Hello World!",
+  "basicsClockSecondText": "This is another text box",
+  "basicsClockThirdText": "And this is a third one",
+  "basicsClockWelcome": "Welcome to Flutter!",
+  "basicsClockBuild": "Let's build something amazing.",
+  "basicsClockPressMe": "Press Me",
+  "basicsClockCounter": "Counter: {count}",
+  "@basicsClockCounter": {
+    "placeholders": {
+      "count": { "type": "String" }
+    }
+  },
+  "basicsClockHi": "Hi!",
+  "basicsClockTypeHint": "Type something here",
+  "basicsClockAdd": "Press me!",
+  "basicsClockNumberError": "Enter a whole number from 0 to 1,000,000,000",
+  "basicsClockSum": "Sum: {sum}",
+  "@basicsClockSum": {
+    "placeholders": {
+      "sum": { "type": "String" }
+    }
+  },
+  "basicsHtmlTitle": "Change HTML text",
+  "basicsHtmlSummary": "A local page in a WebView, with your text escaped",
+  "basicsHtmlInitial": "Hello, World!",
+  "basicsHtmlInput": "Enter new text",
+  "basicsHtmlRequired": "Please enter some text",
+  "basicsHtmlChange": "Change Text",
+  "basicsHtmlNote": "JavaScript is off. The app rebuilds the page with your text escaped."
+}
